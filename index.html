@@ -1,0 +1,66 @@
+<<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaONG - Conectando Causas e Pessoas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌎 ConectaONG</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#voluntarios">Voluntários</a></li>
+        <li><a href="#doacoes">Doações</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre a Plataforma</h2>
+      <p>A ConectaONG é uma plataforma criada para ajudar ONGs a divulgar projetos, captar recursos e engajar voluntários.</p>
+    </section>
+
+    <section id="projetos">
+      <h2>Projetos em Destaque</h2>
+      <div id="listaProjetos"></div>
+    </section>
+
+    <section id="voluntarios">
+      <h2>Seja um Voluntário</h2>
+      <form id="formVoluntario">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+        <input type="email" id="email" placeholder="Seu e-mail" required>
+        <textarea id="interesse" placeholder="Área de interesse" required></textarea>
+        <button type="submit">Cadastrar</button>
+      </form>
+
+      <h3>Voluntários Cadastrados:</h3>
+      <ul id="listaVoluntarios"></ul>
+    </section>
+
+    <section id="doacoes">
+      <h2>Faça uma Doação</h2>
+      <p>Ajude nossos projetos com qualquer valor. Sua contribuição faz a diferença!</p>
+      <button onclick="alert('Simulação de doação enviada!')">Doar Agora 💖</button>
+    </section>
+
+    <section id="contato">
+      <h2>Contato</h2>
+      <p>Email: contato@conectaong.org.br</p>
+      <p>Telefone: (11) 99999-9999</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ConectaONG - Desenvolvido por [Gabriel Nascimento]</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
